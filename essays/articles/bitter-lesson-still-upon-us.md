@@ -33,7 +33,7 @@ slug: bitter-lesson-still-upon-us
   .bt-fig .tile { fill: var(--pl-surface); stroke: var(--pl-rule); }
   .bt-fig figcaption { margin-top: 1rem; color: var(--pl-text-muted); font-size: .9rem; line-height: 1.5; }
   .bt-fig details { margin-top: .8rem; font-size: .85rem; }
-  .bt-fig summary { cursor: pointer; font: .7rem var(--pl-font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--pl-text-muted); }
+  .bt-fig summary { cursor: pointer; font: .7rem var(--pl-font-mono); letter-spacing: .06em; text-transform: lowercase; color: var(--pl-text-muted); }
   .bt-fig details table { margin: .6rem 0 0; font-size: .85rem; }
   .bt-fig details td, .bt-fig details th { padding: .35rem .5rem; }
   @media (max-width: 600px) { .bt-fig { margin: 1.8rem 0; } }

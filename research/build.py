@@ -220,6 +220,9 @@ def chrome_head(title, description, canonical, feed_title="plicara research", fe
     <link rel="stylesheet" href="/assets/tokens.css" />
     <link rel="alternate" type="application/rss+xml" title="{html.escape(feed_title)}" href="{feed_href}" />
     <link rel="stylesheet" href="/assets/style.css?v=20261102" />
+    <!-- Cloudflare Web Analytics -->
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "a17a5443fcdc48eba921d1cc941f6ce8"}}'></script>
+    <!-- End Cloudflare Web Analytics -->
   </head>
   <body>
     <svg class="paper-defs" aria-hidden="true" focusable="false"><filter id="torn" x="-4%" y="-4%" width="108%" height="108%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter></svg>
